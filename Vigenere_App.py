@@ -76,6 +76,7 @@ def get_char_from_index(index):
     """Mendapatkan karakter dari index"""
     return chr((index % 26) + ord('A'))
 
+@st.cache_data
 def create_vigenere_table():
     """Membuat tabel Vigenere lengkap"""
     alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
