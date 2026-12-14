@@ -99,12 +99,14 @@ text_placeholder = "Masukkan plaintext" if mode == "🔒 Enkripsi" else "Masukka
 plaintext_input = st.sidebar.text_input(
     text_label,
     value="",
-    placeholder=text_placeholder
+    placeholder=text_placeholder,
+    max_chars=5000
 ).upper()
 key_input = st.sidebar.text_input(
     "Key:",
     value="",
-    placeholder="Masukkan key"
+    placeholder="Masukkan key",
+    max_chars=128
 ).upper()
 
 # Filter hanya huruf
